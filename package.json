@@ -1,0 +1,14 @@
+{
+  "name": "useref-player",
+  "version": "0.0.1",
+  "private": true,
+  "description": "React useRef video player served statically",
+  "scripts": {
+    "start": "http-server -p 5173 -c-1",
+    "preview": "http-server -p 5173 -c-1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
+
